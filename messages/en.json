@@ -1,0 +1,29 @@
+{
+  "common": {
+    "appName": "Janakpur House Map",
+    "organization": "Janakpur Sub-Metropolitan City",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "empty": "No records found",
+    "search": "Search",
+    "language": "Language"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "properties": "Properties",
+    "documents": "Documents",
+    "gis": "GIS Map",
+    "reports": "Reports",
+    "settings": "Settings"
+  },
+  "auth": {
+    "login": "Sign in",
+    "logout": "Sign out",
+    "username": "Username",
+    "password": "Password",
+    "unauthorized": "You are not authorized to access this page."
+  },
+  "verification": {
+    "title": "Public Verification"
+  }
+}
